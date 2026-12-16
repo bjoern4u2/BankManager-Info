@@ -3,7 +3,7 @@
 Windows-Programm zur privaten Verwaltung von Bankkonten: Girokonten, Tagesgeld, Festgeld, Depots und
 Kryptowährungen mehrerer Personen – mit Zinsprognose, Steuerberechnung und Einlagensicherung im Blick.
 
-Produktkategorie: Finanzverwaltungssoftware (PC-Programm für Windows) · Version 2.8.0
+Produktkategorie: Finanzverwaltungssoftware (PC-Programm für Windows) · Version 2.8.1
 
 ![Übersicht](bilder/uebersicht.png)
 
